@@ -14,4 +14,4 @@ Select the text, then press `Ctrl` + `Shift` + `Space`. The layout is detected a
 2. Run `LayoutFixer.ahk`.
 3. Layouts and the hotkey are set at the top of the script.
 
-*Idea and tweaks by Ouakil. Script written with Claude.*
+*Idea and tweaks by Ouakil. Built with AI assistance, tested and maintained by me.*
